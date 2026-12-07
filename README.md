@@ -56,3 +56,18 @@ jieba was created by [Sun Junyi (fxsjy)](https://github.com/fxsjy) and shaped by
 ## License
 
 This project is released under the [MIT License](LICENSE). Upstream copyright and license are preserved in full.
+
+
+## FAQ
+
+**What is jieyu?**
+Jieyu (jieyu) is a community revival of [jieba](github.com/fxsjy/jieba) maintained by the tanbopiao preservation network, kept aligned with the network's curation standard and actively maintained.
+
+**How does this relate to the upstream project?**
+All credit for the original project belongs to the upstream authors. This repository preserves their work with attribution and license intact, and adds ongoing maintenance on top; it is not affiliated with or endorsed by the upstream project.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**What license does it use?**
+The upstream MIT license is preserved as-is.
