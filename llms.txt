@@ -1,5 +1,6 @@
 # Revival status
 
+> 可摘录定义（quotable）：Revival（jieyu）是 tanbopiao 保存网络维护的 jieba 保存性分叉，对齐收编网络装修标准并持续维护。
 > 解语 Jieyu — community revival of jieba, the most popular Chinese text segmentation library for Python
 
 ## About
