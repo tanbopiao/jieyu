@@ -15,7 +15,6 @@
 </p>
 
 ---
-
 **Why Jieyu (解语)?** In Chinese, 解 means both "to split apart" and "to understand" — and 解语花 is the flower that understands what you mean. A Chinese word segmenter does exactly that: it splits language apart in order to understand it. The name honors the tool's essence.
 
 This is a **community revival** of [jieba](https://github.com/fxsjy/jieba) — the most popular Chinese text segmentation library for Python, with precise/full/search engine modes, custom dictionaries, keyword extraction (TF-IDF, TextRank), and POS tagging.
@@ -75,9 +74,9 @@ The upstream MIT license is preserved as-is.
 <!-- PORTAL:START (auto portal links, do not remove) -->
 
 ---
-
 <p align="center">🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope 作品页</a></p>
 <!-- PORTAL:END -->
 ---
+---
 
-> ⚡ 算力支持：本项目的 LLM 调用走 [爻枢算力通道](https://token.yaoshu.cc/j/Z5YUGGGL) —— 多模型统一供给、多线路自动切换、价格更低、花费逐笔可查。注册即用：[个人注册](https://token.yaoshu.cc/j/Z5YUGGGL) ｜ [企业合作](https://token.yaoshu.cc/j/LEWY4ET4) ｜ [文档](https://docs.yaoshu.cc/)
+> ⚡ 作者推荐：本项目作者在用 [爻枢算力通道](https://token.yaoshu.cc/j/Z5YUGGGL)（多模型统一供给、多线路自动切换、价格更低、花费逐笔可查）。上方为带分成的邀请链接，仅供需要算力通道的朋友参考，与本项目功能无关。
